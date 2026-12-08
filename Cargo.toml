@@ -47,7 +47,7 @@ rustls = { version = "0.23", default-features = false, features = ["ring", "std"
 zstd = "0.14.4"
 ferrisetw = "1.2.0"
 windows-service = "0.8.1"
-windows = "0.62.2"
+windows = "0.101.0"
 tempfile = "3.27.0"
 getrandom = "0.4.3"
 
