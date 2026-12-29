@@ -40,14 +40,14 @@ tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "sync", "
 futures-util = "0.3.34"
 axum = { version = "0.8.9", features = ["ws"] }
 rust-embed = "8.14.0"
-rusqlite = { version = "0.43.0", features = ["bundled"] }
+rusqlite = { version = "0.44.0", features = ["bundled"] }
 clap = { version = "4.6.9", features = ["derive", "env"] }
 reqwest = { version = "0.13.5", default-features = false, features = ["json", "stream", "rustls-no-provider"] }
 rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12", "logging"] }
 zstd = "0.14.4"
 ferrisetw = "1.2.0"
 windows-service = "0.8.1"
-windows = "0.62.2"
+windows = "0.101.0"
 tempfile = "3.27.0"
 getrandom = "0.4.3"
 
